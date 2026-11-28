@@ -1,5 +1,7 @@
 # The Look E-Commerce Cohort & LTV Analysis
 
+<img width="6150" height="3525" alt="dashboard_overview" src="https://github.com/user-attachments/assets/226880a6-19dd-457f-be98-96a28a56277a" />
+
 
 ## Tech Stack
 * **Database:** PostgreSQL / PgAdmin4
@@ -28,3 +30,5 @@
 * `/sql`: PostgreSQL queries for exploratory status checks, cohort indexing, and `analytics_cohort_ltv` table creation.
 * `/powerbi`: Dashboard file containing the retention heatmap matrix, cumulative LTV line chart, DAX measures, and yearly slicer.
 * `/images`: Dashboard screenshot.
+
+Read the full step-by-step breakdown in my [Substack](https://mateusfranz.substack.com/p/acquisition-gets-the-glory-retention?r=3tyiz8&utm_campaign=post-expanded-share&utm_medium=web).
